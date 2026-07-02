@@ -99,13 +99,13 @@
 }
 
 @utility gold-line {
-  position: relative;
+  &::after {
+    content: "";
+    display: block;
+    width: 44px;
+    height: 1px;
+    background: var(--gold);
+    margin-top: 0.75rem;
+  }
 }
-@utility gold-line::after {
-  content: "";
-  display: block;
-  width: 44px;
-  height: 1px;
-  background: var(--gold);
-  margin-top: 0.75rem;
-}
+
