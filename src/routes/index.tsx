@@ -1,13 +1,13 @@
 import { createFileRoute } from "@tanstack/react-router";
-import logo from "@/assets/tazayun-logo.png.asset.json";
-import bojAqua from "@/assets/boj-relief-sun-aqua.webp.asset.json";
-import bojRice from "@/assets/boj-relief-sun-rice.webp.asset.json";
-import ayurveda from "@/assets/rituals-ayurveda.webp.asset.json";
-import yozakura from "@/assets/rituals-yozakura.webp.asset.json";
-import yozakuraMini from "@/assets/rituals-yozakura-mini.avif.asset.json";
-import niacinamide from "@/assets/ordinary-niacinamide.webp.asset.json";
-import ahaBha from "@/assets/ordinary-aha-bha.webp.asset.json";
-import glycolic from "@/assets/ordinary-glycolic.webp.asset.json";
+const logo = { url: "/images/tazayun-logo.png" };
+const bojAqua = { url: "/images/boj-relief-sun-aqua.webp" };
+const bojRice = { url: "/images/boj-relief-sun-rice.webp" };
+const ayurveda = { url: "/images/rituals-ayurveda.webp" };
+const yozakura = { url: "/images/rituals-yozakura.webp" };
+const yozakuraMini = { url: "/images/rituals-yozakura-mini.avif" };
+const niacinamide = { url: "/images/ordinary-niacinamide.webp" };
+const ahaBha = { url: "/images/ordinary-aha-bha.webp" };
+const glycolic = { url: "/images/ordinary-glycolic.webp" };
 
 export const Route = createFileRoute("/")({
   head: () => ({
