@@ -29,6 +29,7 @@ type Product = {
   brand: string;
   tagline: string;
   description: string;
+  price: string;
   image: string;
   category: "Skincare" | "Body Ritual" | "Sun Care";
   size?: string;
