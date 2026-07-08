@@ -41,7 +41,8 @@ const products: Product[] = [
     brand: "Beauty of Joseon",
     tagline: "SPF50+ PA++++",
     description:
-      "A cult-favourite Korean chemical sunscreen with 30% rice extract and probiotics. Weightless, glow-lending, and never white-casting.",
+      "Une protection solaire chimique coréenne culte, à base de 30% d'extrait de riz et de probiotiques. Texture légère, fini lumineux, sans effet blanc.",
+    price: "240 MAD",
     image: bojRice.url,
     category: "Sun Care",
     size: "50 ml",
@@ -51,7 +52,8 @@ const products: Product[] = [
     brand: "Beauty of Joseon",
     tagline: "SPF50+ PA++++",
     description:
-      "A refreshing aqua-fluid sunscreen with rice extract and panthenol. Hydrates, soothes and layers beautifully under makeup.",
+      "Un fluide solaire rafraîchissant à l'extrait de riz et au panthénol. Hydrate, apaise et se superpose parfaitement sous le maquillage.",
+    price: "240 MAD",
     image: bojAqua.url,
     category: "Sun Care",
     size: "50 ml",
@@ -59,36 +61,40 @@ const products: Product[] = [
   {
     name: "The Ritual of Ayurveda — Coffret",
     brand: "Rituals",
-    tagline: "Indian Rose & Sweet Almond Oil",
+    tagline: "Rose Indienne & Huile d'Amande Douce",
     description:
-      "A gifting coffret inspired by the ancient art of living wisely. Shower foam, whipped body cream, nourishing shower oil and hair & body mist.",
+      "Un coffret cadeau inspiré de l'art ancestral de vivre avec sagesse. Mousse de douche, crème corps fouettée, huile de douche nourrissante et brume cheveux & corps.",
+    price: "370 MAD",
     image: ayurveda.url,
     category: "Body Ritual",
   },
   {
     name: "The Ritual of Yozakura — Coffret",
     brand: "Rituals",
-    tagline: "Black Rice & Yoshino Cherry",
+    tagline: "Riz Noir & Cerisier Yoshino",
     description:
-      "Cherish the night. A four-piece ritual with rich foaming shower gel, whipped body cream, hair & body mist and body lotion mousse.",
+      "Célébrez la nuit. Un rituel en quatre pièces : gel douche moussant riche, crème corps fouettée, brume cheveux & corps et mousse hydratante corps.",
+    price: "370 MAD",
     image: yozakura.url,
     category: "Body Ritual",
   },
   {
     name: "Yozakura Mini Duo — Bain & Corps",
     brand: "Rituals",
-    tagline: "Travel-size ritual",
+    tagline: "Rituel format voyage",
     description:
-      "A delicate mini duo pairing the Yozakura foaming shower gel with a whipped body cream — the night ritual, in miniature.",
+      "Un délicat duo miniature associant le gel douche moussant Yozakura à une crème corps fouettée — le rituel du soir, en miniature.",
+    price: "190 MAD",
     image: yozakuraMini.url,
     category: "Body Ritual",
   },
   {
     name: "Niacinamide 10% + Zinc 1%",
-    brand: "Ombrace",
-    tagline: "High-Strength Blemish Formula",
+    brand: "The Ordinary",
+    tagline: "Formule Haute Concentration Anti-Imperfections",
     description:
-      "A clinical vitamin and mineral serum that visibly reduces the appearance of blemishes, congestion and enlarged pores.",
+      "Un sérum clinique aux vitamines et minéraux qui réduit visiblement l'apparence des imperfections, des congestions et des pores dilatés.",
+    price: "240 MAD",
     image: niacinamide.url,
     category: "Skincare",
     size: "60 ml",
@@ -96,9 +102,10 @@ const products: Product[] = [
   {
     name: "AHA 30% + BHA 2% Peeling Solution",
     brand: "The Ordinary",
-    tagline: "10-minute exfoliating facial",
+    tagline: "Soin exfoliant express 10 minutes",
     description:
-      "A deep-exfoliating mask with glycolic, lactic, tartaric, citric and salicylic acids. For a smoother, brighter, more even complexion.",
+      "Un masque exfoliant en profondeur aux acides glycolique, lactique, tartrique, citrique et salicylique. Pour un teint plus lisse, éclatant et uniforme.",
+    price: "190 MAD",
     image: ahaBha.url,
     category: "Skincare",
     size: "30 ml",
@@ -106,9 +113,10 @@ const products: Product[] = [
   {
     name: "Glycolic Acid 7% Toning Solution",
     brand: "The Ordinary",
-    tagline: "Exfoliating tonic, pH ~3.6",
+    tagline: "Tonique exfoliant, pH ~3,6",
     description:
-      "A daily-use exfoliating toner that gently resurfaces the skin, refines texture and enhances clarity night after night.",
+      "Un tonique exfoliant à usage quotidien qui resurface délicatement la peau, affine le grain et révèle la clarté du teint soir après soir.",
+    price: "270 MAD",
     image: glycolic.url,
     category: "Skincare",
     size: "240 ml",
