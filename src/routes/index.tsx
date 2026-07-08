@@ -336,13 +336,16 @@ function ProductCard({ product, featured }: { product: Product; featured?: boole
         <p className="mt-4 flex-1 text-sm leading-relaxed text-muted-foreground">
           {product.description}
         </p>
-        <div className="mt-6 flex items-center justify-between border-t border-border pt-4">
-          <span className="text-xs uppercase tracking-[0.2em] text-muted-foreground">
-            {product.size ?? "Coffret"}
-          </span>
+        <div className="mt-6 flex items-end justify-between border-t border-border pt-4">
+          <div className="flex flex-col">
+            <span className="text-[10px] uppercase tracking-[0.24em] text-muted-foreground">
+              {product.size ?? "Coffret"}
+            </span>
+            <span className="mt-1 font-serif text-xl text-primary">{product.price}</span>
+          </div>
           <a
             href={`${WHATSAPP}?text=${encodeURIComponent(
-              `Bonjour Tazayun, je souhaite commander : ${product.brand} — ${product.name}.`,
+              `Bonjour Tazayun, je souhaite commander : ${product.brand} — ${product.name} (${product.price}).`,
             )}`}
             target="_blank"
             rel="noreferrer"
