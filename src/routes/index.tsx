@@ -228,7 +228,6 @@ function Marquee() {
     "Beauty of Joseon",
     "Rituals Cosmetics",
     "The Ordinary",
-    "Ombrace",
     "K-Beauty",
     "Skin Rituals",
   ];
