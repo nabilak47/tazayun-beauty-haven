@@ -149,10 +149,18 @@ function Header() {
           <span className="font-serif text-2xl tracking-[0.28em] text-primary">TAZAYUN</span>
         </a>
         <nav className="hidden items-center gap-10 text-sm tracking-[0.18em] uppercase text-primary md:flex">
-          <a href="#story" className="transition-colors hover:text-accent">Maison</a>
-          <a href="#collection" className="transition-colors hover:text-accent">Collection</a>
-          <a href="#rituals" className="transition-colors hover:text-accent">Rituels</a>
-          <a href="#contact" className="transition-colors hover:text-accent">Contact</a>
+          <a href="#story" className="transition-colors hover:text-accent">
+            Maison
+          </a>
+          <a href="#collection" className="transition-colors hover:text-accent">
+            Collection
+          </a>
+          <a href="#rituals" className="transition-colors hover:text-accent">
+            Rituels
+          </a>
+          <a href="#contact" className="transition-colors hover:text-accent">
+            Contact
+          </a>
         </nav>
         <a
           href={WHATSAPP}
@@ -185,13 +193,13 @@ function Hero() {
           </p>
           <h1 className="font-serif text-5xl leading-[1.05] md:text-7xl">
             L'art discret <br />
-            de la <em className="text-[color:var(--gold-soft)] not-italic italic">beauté</em> choisie.
+            de la <em className="text-[color:var(--gold-soft)] not-italic italic">beauté</em>{" "}
+            choisie.
           </h1>
           <p className="mt-8 max-w-xl text-base leading-relaxed text-[color:var(--cream)]/85 md:text-lg">
-            Tazayun rassemble une sélection confidentielle de soins et rituels
-            corps parmi les maisons les plus recherchées — Beauty of Joseon,
-            Rituals Cosmetics, The Ordinary. Chaque objet est choisi pour son
-            geste, sa formule et sa promesse.
+            Tazayun rassemble une sélection confidentielle de soins et rituels corps parmi les
+            maisons les plus recherchées — Beauty of Joseon, Rituals Cosmetics, The Ordinary. Chaque
+            objet est choisi pour son geste, sa formule et sa promesse.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
             <a
@@ -253,15 +261,13 @@ function Story() {
           </h2>
           <div className="mt-6 h-px w-16 bg-accent" />
           <p className="mt-8 text-base leading-relaxed text-muted-foreground md:text-lg">
-            Tazayun est née d'une conviction simple&nbsp;: la beauté ne se
-            consomme pas, elle se cultive. Nous parcourons les maisons les plus
-            exigeantes — de Séoul à Amsterdam — pour ne retenir que les gestes
-            qui comptent vraiment.
+            Tazayun est née d'une conviction simple&nbsp;: la beauté ne se consomme pas, elle se
+            cultive. Nous parcourons les maisons les plus exigeantes — de Séoul à Amsterdam — pour
+            ne retenir que les gestes qui comptent vraiment.
           </p>
           <p className="mt-4 text-base leading-relaxed text-muted-foreground md:text-lg">
-            Chaque produit est authentifié, conservé dans nos conditions et
-            expédié à travers le Maroc avec le même soin qu'on offre à un
-            présent.
+            Chaque produit est authentifié, conservé dans nos conditions et expédié à travers le
+            Maroc avec le même soin qu'on offre à un présent.
           </p>
         </div>
         <div className="grid grid-cols-2 gap-4">
@@ -296,8 +302,8 @@ function Collection() {
             </h2>
           </div>
           <p className="max-w-md text-sm text-muted-foreground">
-            Chaque référence est disponible sur commande. Écrivez-nous sur
-            WhatsApp ou Instagram pour connaître les tarifs et la disponibilité.
+            Chaque référence est disponible sur commande. Écrivez-nous sur WhatsApp ou Instagram
+            pour connaître les tarifs et la disponibilité.
           </p>
         </div>
 
@@ -378,17 +384,21 @@ function Rituals() {
     },
   ];
   return (
-    <section id="rituals" className="relative overflow-hidden bg-primary py-24 text-primary-foreground md:py-32">
+    <section
+      id="rituals"
+      className="relative overflow-hidden bg-primary py-24 text-primary-foreground md:py-32"
+    >
       <div
         aria-hidden
         className="absolute inset-0 opacity-10"
         style={{
-          backgroundImage:
-            "radial-gradient(circle at 90% 10%, var(--gold) 0, transparent 40%)",
+          backgroundImage: "radial-gradient(circle at 90% 10%, var(--gold) 0, transparent 40%)",
         }}
       />
       <div className="container-narrow relative">
-        <p className="text-xs uppercase tracking-[0.4em] text-[color:var(--gold-soft)]">Nos Rituels</p>
+        <p className="text-xs uppercase tracking-[0.4em] text-[color:var(--gold-soft)]">
+          Nos Rituels
+        </p>
         <h2 className="mt-4 max-w-2xl font-serif text-4xl leading-tight md:text-5xl">
           Trois gestes pour une beauté qui dure.
         </h2>
@@ -419,9 +429,8 @@ function Contact() {
             Une commande, une question, un cadeau à composer&nbsp;?
           </h2>
           <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground">
-            Nous répondons personnellement à chaque message. Le plus simple
-            reste WhatsApp — rapide, direct, avec toutes les recommandations
-            que vous voudrez.
+            Nous répondons personnellement à chaque message. Le plus simple reste WhatsApp — rapide,
+            direct, avec toutes les recommandations que vous voudrez.
           </p>
           <a
             href={WHATSAPP}
@@ -477,16 +486,50 @@ function Footer() {
       <div className="container-narrow flex flex-col items-center gap-6 py-10 md:flex-row md:justify-between">
         <div className="flex items-center gap-3">
           <img src={logo.url} alt="Tazayun" className="h-10 w-10 rounded-full" />
-          <span className="font-serif tracking-[0.28em] text-[color:var(--gold-soft)]">TAZAYUN</span>
+          <span className="font-serif tracking-[0.28em] text-[color:var(--gold-soft)]">
+            TAZAYUN
+          </span>
         </div>
         <p className="text-xs uppercase tracking-[0.28em] text-[color:var(--cream)]/60">
           © {new Date().getFullYear()} Tazayun · Maison de Beauté · Maroc
         </p>
         <div className="flex gap-5 text-[color:var(--gold-soft)]">
-          <a href={INSTAGRAM} target="_blank" rel="noreferrer" aria-label="Instagram" className="hover:text-[color:var(--gold)]"><InstaIcon /></a>
-          <a href={TIKTOK} target="_blank" rel="noreferrer" aria-label="TikTok" className="hover:text-[color:var(--gold)]"><TikTokIcon /></a>
-          <a href={FACEBOOK} target="_blank" rel="noreferrer" aria-label="Facebook" className="hover:text-[color:var(--gold)]"><FacebookIcon /></a>
-          <a href={WHATSAPP} target="_blank" rel="noreferrer" aria-label="WhatsApp" className="hover:text-[color:var(--gold)]"><WhatsappIcon /></a>
+          <a
+            href={INSTAGRAM}
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Instagram"
+            className="hover:text-[color:var(--gold)]"
+          >
+            <InstaIcon />
+          </a>
+          <a
+            href={TIKTOK}
+            target="_blank"
+            rel="noreferrer"
+            aria-label="TikTok"
+            className="hover:text-[color:var(--gold)]"
+          >
+            <TikTokIcon />
+          </a>
+          <a
+            href={FACEBOOK}
+            target="_blank"
+            rel="noreferrer"
+            aria-label="Facebook"
+            className="hover:text-[color:var(--gold)]"
+          >
+            <FacebookIcon />
+          </a>
+          <a
+            href={WHATSAPP}
+            target="_blank"
+            rel="noreferrer"
+            aria-label="WhatsApp"
+            className="hover:text-[color:var(--gold)]"
+          >
+            <WhatsappIcon />
+          </a>
         </div>
       </div>
     </footer>
@@ -496,7 +539,14 @@ function Footer() {
 /* ---------- Icons ---------- */
 function InstaIcon() {
   return (
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
+    <svg
+      width="22"
+      height="22"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.5"
+    >
       <rect x="3" y="3" width="18" height="18" rx="5" />
       <circle cx="12" cy="12" r="4" />
       <circle cx="17.5" cy="6.5" r="1" fill="currentColor" />
